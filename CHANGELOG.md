@@ -6,3 +6,5 @@
 - Menambah `GAME_DESIGN.md` (salinan Markdown dari konsep v0.1), `TASKS.md`, dan `CHANGELOG.md`.
 - Menghapus `New Text Document.txt` (file kosong).
 - Menambah `ARCHITECTURE.md` (usulan) dan memperluas `TASKS.md`.
+- TASK-004: setup Rojo 7.8.1, `README.md`, script uji server dan client.
+- TASK-005: `Rules`, `Types`, `MatchState`, dan tes.

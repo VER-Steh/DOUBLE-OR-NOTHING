@@ -1,6 +1,6 @@
 # ARCHITECTURE (Usulan v0.1)
 
-> Status: **usulan**, belum disetujui kedua developer. Belum ada kode di repo.
+> Status: **usulan**, belum disetujui kedua developer. Fondasi kode (TASK-004, 005) sudah ada dan menunggu review.
 
 ## Prinsip
 1. Server memegang seluruh state dan validasi.

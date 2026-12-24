@@ -11,8 +11,8 @@ Isi Owner **sebelum** mulai. Satu file dipegang satu orang pada satu waktu.
 | TASK-001 | Kunci aturan dasar | 0 Keputusan | - | Belum diambil | TODO |
 | TASK-002 | Kartu awal tiga kelas (desain) | 0 Keputusan | 001 | Belum diambil | TODO |
 | TASK-003 | Build Card dan resep (desain) | 0 Keputusan | 001 | Belum diambil | TODO |
-| TASK-004 | Setup proyek Rojo | 1 Fondasi | Persetujuan ARCHITECTURE | Belum diambil | TODO |
-| TASK-005 | Types, Rules, MatchState | 1 Fondasi | 004 | Belum diambil | TODO |
+| TASK-004 | Setup proyek Rojo | 1 Fondasi | Persetujuan ARCHITECTURE | Claude | REVIEW |
+| TASK-005 | Types, Rules, MatchState | 1 Fondasi | 004 | Claude | REVIEW |
 | TASK-006 | Deck dan hand | 2 Engine | 001, 005 | Belum diambil | TODO |
 | TASK-007 | Giliran dan Mana | 2 Engine | 001, 005 | Belum diambil | TODO |
 | TASK-008 | Combat dan effect dasar | 2 Engine | 002, 005 | Belum diambil | TODO |
