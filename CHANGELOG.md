@@ -8,3 +8,5 @@
 - Menambah `ARCHITECTURE.md` (usulan) dan memperluas `TASKS.md`.
 - TASK-004: setup Rojo 7.8.1, `README.md`, script uji server dan client.
 - TASK-005: `Rules`, `Types`, `MatchState`, dan tes.
+- TASK-001 (sebagian): aturan aksi, Mana, dan refill dicatat di `GAME_RULES.md`.
+- TASK-006 dan 007: `DeckSystem`, `TurnSystem`, dan tes.

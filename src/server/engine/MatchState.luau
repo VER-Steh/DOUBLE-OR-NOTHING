@@ -23,13 +23,15 @@ function MatchState.new(rules: StartRules, setups: { Setup })
 			class = setup.class,
 			hp = rules.startingHp,
 			mana = rules.startingMana,
+			maxMana = rules.startingMana,
+			turnsTaken = 0,
 			hand = {}, -- diisi DeckSystem (TASK-006)
 			buildCards = {}, -- tidak ada Build Card gratis di awal
 			eliminated = false,
 		})
 	end
 
-	return { players = players }
+	return { players = players, turnIndex = 0, nextInstanceId = 1 }
 end
 
 return MatchState

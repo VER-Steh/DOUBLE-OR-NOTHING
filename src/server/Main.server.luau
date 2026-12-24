@@ -11,4 +11,14 @@ local match = MatchState.new(Rules, {
 	{ userId = 3, class = "Joker" },
 })
 
-print(`[DoN] Server siap. Match uji: {#match.players} pemain, HP {match.players[1].hp}`)
+-- Kartu tiruan sampai TASK-002 selesai.
+local pools = { Dragon = { "dummy_dragon" }, Heaven = { "dummy_heaven" }, Joker = { "dummy_joker" } }
+local random = Random.new()
+local function rng(min: number, max: number): number
+	return random:NextInteger(min, max)
+end
+
+local TurnSystem = require(script.Parent.engine:WaitForChild("TurnSystem"))
+local first = TurnSystem.advance(match, Rules, pools, rng)
+
+print(`[DoN] Server siap. {#match.players} pemain, giliran {first.class}, Mana {first.mana}, kartu {#first.hand}`)

@@ -11,6 +11,8 @@ export type PlayerState = {
 	class: ClassName,
 	hp: number,
 	mana: number,
+	maxMana: number,
+	turnsTaken: number,
 	hand: { CardInstance },
 	buildCards: { CardInstance },
 	eliminated: boolean,
@@ -18,6 +20,8 @@ export type PlayerState = {
 
 export type MatchState = {
 	players: { PlayerState },
+	turnIndex: number, -- 0 sebelum giliran pertama
+	nextInstanceId: number,
 }
 
 return {}
