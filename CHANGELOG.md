@@ -1,0 +1,7 @@
+# CHANGELOG
+
+## 2026-12-24
+
+- Menambah dokumen konsep awal (`.docx` v0.1 dan `Context_project_Claude.md`).
+- Menambah `GAME_DESIGN.md` (salinan Markdown dari konsep v0.1), `TASKS.md`, dan `CHANGELOG.md`.
+- Menghapus `New Text Document.txt` (file kosong).
